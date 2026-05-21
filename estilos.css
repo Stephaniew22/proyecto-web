@@ -1,0 +1,177 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #E6DDD0;
+    color: #2A211C;
+    font-family: 'Petrona', serif;
+}
+header{
+    background-color: #F5F1EA;
+    padding: 20px 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo img{
+    width: 35px;
+}
+.logo h1{
+    font-family: 'Tinos', serif;
+    font-style: italic;
+    font-size: 32px;
+    font-weight: 400;
+}
+nav ul{
+    list-style: none;
+
+    display: flex;
+    gap: 25px;
+}
+nav a{
+    text-decoration: none;
+    color: #2A211C;
+    font-size: 16px;
+}
+.hero{
+    background-color: #6E1218;
+    color: #F5F1EA;
+
+    text-align: center;
+
+    padding: 100px 20px;
+}
+.hero p{
+    color: #C8A96B;
+    margin-bottom: 15px;
+}
+.hero h2{
+    font-family: 'Tinos', serif;
+    font-style: italic;
+    font-size: 56px;
+    font-weight: 400;
+
+    margin-bottom: 20px;
+}
+form{
+    background-color: #F5F1EA;
+
+    width: 60%;
+
+    margin: 30px auto 0;
+
+    padding: 12px;
+
+    border-radius: 20px;
+
+    display: flex;
+    gap: 10px;
+}
+input{
+    border: none;
+    padding: 12px;
+
+    font-family: 'Petrona', serif;
+}
+input[type="search"],
+input[type="text"]{
+    flex: 1;
+
+    background-color: transparent;
+}
+input[type="submit"]{
+    background-color: #C8A96B;
+    color: #2A211C;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+}
+.destinos{
+    padding: 50px 40px;
+}
+.destinos h2,
+.temporada h2{
+    font-size: 38px;
+    font-weight: 500;
+
+    margin-bottom: 25px;
+}
+.botones{
+    display: flex;
+    gap: 12px;
+
+    margin-bottom: 25px;
+}
+.botones a{
+    background-color: #F5F1EA;
+
+    padding: 10px 16px;
+
+    text-decoration: none;
+
+    color: #2A211C;
+
+    border-radius: 6px;
+}
+iframe{
+    width: 100%;
+    height: 300px;
+
+    border-radius: 10px;
+}
+.temporada{
+    padding: 0 40px 60px;
+}
+.tarjetas{
+    display: flex;
+    justify-content: space-between;
+
+    gap: 25px;
+}
+article{
+    background-color: #F5F1EA;
+
+    width: 32%;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+}
+article img{
+    width: 100%;
+    height: 180px;
+
+    object-fit: cover;
+}
+article h3{
+    font-size: 22px;
+    font-weight: 600;
+
+    padding: 15px 15px 5px;
+}
+article p{
+    font-size: 16px;
+
+    color: #7A6A5F;
+
+    padding: 0 15px 20px;
+}
+footer{
+    background-color: #6E1218;
+
+    color: #F5F1EA;
+
+    text-align: center;
+
+    padding: 20px;
+}
